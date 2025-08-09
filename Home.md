@@ -81,6 +81,6 @@
 
 ## 부록
 - 원본 보고서
-  - RAG ON: 
-  - RAG OFF: 
+  - RAG ON: [RAG ON 자료](https://github.com/CutTheWire/Dogi/wiki/RAG-ON)
+  - RAG OFF: [RAG OFF 자료](https://github.com/CutTheWire/Dogi/wiki/RAG-OFF)
 - 모델: llama-3-Korean-Bllossom-8B
