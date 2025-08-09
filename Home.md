@@ -1,9 +1,13 @@
 # 🐕 RAG ON vs RAG OFF 모델 답변 비교 리포트 (2025-08-09)
 
-> 성능: RAG ON 평균 6.35초, RAG OFF 평균 3.21초 → 속도는 기본 모델이 2배 가량 빠름.
-> 품질: 두 모드 모두 안전장치(의사 상담 권고) 포함. 다만 일부 문장 정확도/자연스러움 문제 존재.
-> 권장: 벡터 검색 품질 튜닝과 응답 후처리(클리너/룰 기반 검수)로 RAG의 장점(정확성)을 체감하게 개선.
+**성능**
+- RAG ON 평균 6.35초, RAG OFF 평균 3.21초 → 속도는 기본 모델이 2배 가량 빠름.
 
+**품질**
+- 두 모드 모두 안전장치(의사 상담 권고) 포함. 다만 일부 문장 정확도/자연스러움 문제 존재.
+
+**권장**-
+- 벡터 검색 품질 튜닝과 응답 후처리(클리너/룰 기반 검수)로 RAG의 장점(정확성)을 체감하게 개선
 ---
 
 ## 테스트 개요
@@ -64,4 +68,5 @@
 - 원본 보고서
   - RAG ON: [RAG ON 자료](https://github.com/CutTheWire/Dogi/wiki/RAG-ON)
   - RAG OFF: [RAG OFF 자료](https://github.com/CutTheWire/Dogi/wiki/RAG-OFF)
-- 모델: llama-3-Korean-Bllossom-8B
+- 모델: [MLP-KTLim의 llama-3-Korean-Bllossom-8B](https://huggingface.co/MLP-KTLim/llama-3-Korean-Bllossom-8B-gguf-Q4_K_M)
+- 데이터셋: [AI HUB의 반려견 성장 및 질병관련 말뭉치 데이터](https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=data&dataSetSn=71879)
