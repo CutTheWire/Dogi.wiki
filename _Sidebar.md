@@ -1,4 +1,4 @@
-- [원본 보고서](https://github.com/CutTheWire/Dogi/wiki)
+- [메인 보고서](https://github.com/CutTheWire/Dogi/wiki)
   - RAG ON: [RAG ON 자료](https://github.com/CutTheWire/Dogi/wiki/RAG-ON)
   - RAG OFF: [RAG OFF 자료](https://github.com/CutTheWire/Dogi/wiki/RAG-OFF)
 
